@@ -264,6 +264,24 @@
                         margin-top: 1.5rem;
                   }
 
+                  .video-box {
+                        width: min(100%, 22rem);
+                        margin: 1.5rem auto;
+                        border-radius: 12px;
+                        overflow: hidden;
+                        border: 1px solid var(--line);
+                        background: #000000;
+                        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+                  }
+
+                  .video-box video {
+                        display: block;
+                        width: 100%;
+                        height: auto;
+                        aspect-ratio: 9 / 16;
+                        object-fit: contain;
+                  }
+
                   footer {
                         border-top: 1px solid var(--line);
                         padding: 1.8rem 0;
@@ -465,6 +483,21 @@
                                                 Clips cortos para tu marketing o
                                                 para el hero de tu página web.
                                           </p>
+                                          <div class="video-box">
+                                                <video
+                                                      controls
+                                                      preload="metadata"
+                                                      playsinline
+                                                      poster="img/poster-video.webp"
+                                                >
+                                                      <source
+                                                            src="video/diseno-web-video.mp4"
+                                                            type="video/mp4"
+                                                      />
+                                                      Tu navegador no soporta la
+                                                      reproducción de video.
+                                                </video>
+                                          </div>
                                     </li>
                               </ul>
                         </div>
