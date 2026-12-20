@@ -1,0 +1,16 @@
+# Archivos del sistema (Linux / Windows / macOS)
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuraciones locales del editor (opcional)
+.vscode/
+
+# Respaldos temporales y logs
+*.bak
+*.tmp
+*.log
